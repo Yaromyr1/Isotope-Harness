@@ -1,0 +1,47 @@
+Isotope Source-Available License
+
+Copyright (c) 2026 Yaromyr Datsenko. All rights reserved.
+
+1. GRANT OF USE
+Permission is granted, free of charge, to download, install, and use
+this software (the "Software") for personal, non-commercial purposes.
+
+2. VIEWING
+You may view and read the source code of the Software for personal,
+educational, and reference purposes.
+
+3. RESTRICTIONS
+Without prior written permission from the copyright holder, you may not:
+  a. distribute, publish, or share modified versions of the Software
+     or any work derived from it;
+  b. sell, sublicense, rent, or otherwise commercially exploit the
+     Software or any copy of it;
+  c. remove or alter this license or any copyright notice.
+
+4. PRIVATE MODIFICATIONS
+You may modify the Software for your own private use, provided the
+modified version is not distributed to anyone else.
+
+5. UNMODIFIED COPIES
+You may share unmodified, complete copies of the Software, including
+this license file, free of charge.
+
+6. OWNERSHIP
+The Software is licensed, not sold. All rights not expressly granted
+in this license are reserved by the copyright holder.
+
+7. TERMINATION
+This license terminates automatically if you violate any of its terms.
+On termination you must stop using the Software and delete all copies.
+
+8. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR
+ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE
+SOFTWARE.
+
+9. PERMISSION REQUESTS
+To request permission for anything not allowed above, contact the
+copyright holder through the project's repository.
